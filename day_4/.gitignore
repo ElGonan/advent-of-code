@@ -1,0 +1,11 @@
+# uv / entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Build (si empaquetas)
+dist/
+build/
+*.egg-info/
